@@ -8,7 +8,7 @@ description: "Antonio Ferraro – Ph.D. in Economics and Quantitative Methods. A
 <h2>Overview</h2>
 <div class="card">
 <p>I am an economist with a PhD in Economics and Quantitative Methods from the University of Genoa. My experience spans applied economic research, financial data analysis and large-scale data processing across academia, financial services and technology.</p>
-<p>I currently work as a Research Analyst at Crisil Integral IQ in Wrocław, supporting an investment bank’s economics team.</p>
+<p>I work as a Research Analyst at Crisil Integral IQ in Wrocław, supporting an investment bank’s economics team.</p>
 <p>My research focuses on household finance and investment decisions. My doctoral work examined how housing inheritance shapes household investment and how family offices participate in entrepreneurial finance.</p>
 <p class="overview-actions">
   <a class="btn" href="{{ '/assets/CV_Ferraro.pdf' | relative_url }}" download>Download CV (PDF)</a>
